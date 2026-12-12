@@ -3,24 +3,253 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Doce Encanto</title>
+
+    <title>Doce Encanto | Confeitaria</title>
+
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Ribeye&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Ribeye&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    <h1>Doce Encanto</h1>
-   <img class="imagem-projeto"src="./doce-encanto/logo.jpeg" alt="Logo de Doce Encanto">
-    <p>Doces feitos com carinho para deixar seus momentos mais especiais.</p>
-    <p>Encomendas por telefone ou WhatsApp! (contato fictício para este projeto)</p>
-    <h2>Nossos Doces</h2>>
-    <p><strong>Bolo de pote</strong>  R$ 12,00</p>
-    <img src="imagens/bolo-de-pote.jpg" alt="Bolo de Pote">
-    <p><strong>Brigadeiro</strong>  R$ 3,00</p>
-    <img src="imagens/pexels-evandro-33718630.jpg" alt="Brigadeiro">
-    <p><strong>Beijinho</strong>  R$ 3,00</p>
-    <img src="imagens/pexels-jonathanborba-35224342.jpg" alt="Beijinho">
-    <p><strong>Trufa</strong>  R$ 5,00</p>
-    <img src="imagens/como fazer trufas recheadas Para Vender - Receita Toda Hora.jpeg" alt="Trufa">
-    <p>Entre em contato conosco para mais informações!</p>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#inicio" class="logo">Doce Encanto</a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#doces">Nossos Doces</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <a href="#doces" class="header-button">Ver Doces</a>
+
+        </nav>
+    </header>
+
+
+    <!-- SEÇÃO PRINCIPAL -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-content">
+
+                <span class="hero-subtitle">FEITO COM AMOR E AÇÚCAR</span>
+
+                <h1>
+                    Momentos doces
+                    <br>
+                    começam aqui.
+                </h1>
+
+                <p>
+                    Descubra sabores especiais preparados com carinho
+                    para transformar pequenos momentos em grandes
+                    lembranças.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#doces" class="primary-button">Conheça nossos doces</a>
+
+                    <a href="#sobre" class="secondary-button">
+                        Saiba mais
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="imagens/bolo-de-pote.jpg" alt="Deliciosa sobremesa da Doce Encanto">
+            </div>
+
+        </section>
+
+
+        <!-- SEÇÃO DE DOCES -->
+        <section class="products" id="doces">
+
+            <div class="section-heading">
+
+                <span class="section-subtitle">UM POUQUINHO DE DOÇURA</span>
+
+                <h2>Nossos Doces</h2>
+
+                <p>
+                    Sabores irresistíveis para adoçar o seu dia.
+                </p>
+
+            </div>
+
+
+            <div class="products-grid">
+
+                <!-- DOCE 1 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img src="imagens/bolo-de-pote.jpg" alt="Bolo de pote">
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Bolo de Pote</h3>
+
+                        <p>Camadas deliciosas de bolo e recheio.</p>
+
+                        <div class="product-bottom">
+                            <span class="price">R$ 12,00</span>
+                            <a href="#contato" class="product-button" aria-label="Consultar bolo de pote">→</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DOCE 2 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img src="imagens/pexels-evandro-33718630.jpg" alt="Brigadeiros">
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Brigadeiro</h3>
+
+                        <p>O clássico docinho que todo mundo ama.</p>
+
+                        <div class="product-bottom">
+                            <span class="price">R$ 3,00</span>
+                            <a href="#contato" class="product-button" aria-label="Consultar brigadeiro">→</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DOCE 3 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img src="imagens/pexels-jonathanborba-35224342.jpg" alt="Beijinhos">
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Beijinho</h3>
+
+                        <p>Uma combinação delicada de coco e doçura.</p>
+
+                        <div class="product-bottom">
+                            <span class="price">R$ 3,00</span>
+                            <a href="#contato" class="product-button" aria-label="Consultar beijinho">→</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DOCE 4 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <img src="imagens/como fazer trufas recheadas Para Vender - Receita Toda Hora.jpeg" alt="Trufas recheadas">
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Trufa</h3>
+
+                        <p>Chocolate e recheio em uma combinação perfeita.</p>
+
+                        <div class="product-bottom">
+                            <span class="price">R$ 5,00</span>
+                            <a href="#contato" class="product-button" aria-label="Consultar trufa">→</a>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEÇÃO SOBRE -->
+        <section class="about" id="sobre">
+
+            <div class="about-image">
+
+                <img src="imagens/pexels-jonathanborba-35224342.jpg" alt="Doce artesanal preparado com carinho">
+
+            </div>
+
+            <div class="about-content">
+
+                <span class="section-subtitle">UM TOQUE DE CARINHO</span>
+
+                <h2>Pequenos doces, grandes momentos.</h2>
+
+                <p>
+                    Na Doce Encanto, acreditamos que os melhores momentos
+                    merecem um sabor especial. Cada doce representa uma
+                    combinação de carinho, criatividade e muita doçura.
+                </p>
+
+                <a href="#contato" class="about-button">
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="contact" id="contato">
+
+            <span class="section-subtitle">VAMOS ADOÇAR SEU DIA?</span>
+
+            <h2>Entre em contato!</h2>
+
+            <p>
+                Gostou dos nossos doces? Entre em contato para conhecer
+                nossas opções e tirar suas dúvidas.
+            </p>
+
+            <a href="tel:00000000000" class="primary-button">
+                Fale conosco
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <a href="#inicio" class="footer-logo">Doce Encanto</a>
+
+        <p>
+            © 2026 Doce Encanto. Todos os direitos reservados.
+        </p>
+
+        <p class="project-notice">
+            Projeto fictício desenvolvido para fins de estudo e
+            demonstração de habilidades em Front-End.
+        </p>
+
+    </footer>
+
 </body>
 </html>

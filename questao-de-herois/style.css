@@ -1,0 +1,422 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* =====================================
+   FUNDO MARVEL
+===================================== */
+
+body {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.70)
+        ),
+        url("imagens/fundo-marvel.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* =====================================
+   CARTÃO PRINCIPAL
+===================================== */
+
+.container {
+    background: rgba(12, 12, 12, 0.92);
+    color: white;
+
+    width: 90%;
+    max-width: 650px;
+
+    padding: 40px;
+
+    border: 2px solid #e62429;
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow:
+        0 0 20px rgba(230, 36, 41, 0.35),
+        0 0 45px rgba(0, 0, 0, 0.7);
+}
+
+/* =====================================
+   TÍTULOS
+===================================== */
+
+h1 {
+    color: #e62429;
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+
+    text-shadow:
+        0 0 12px rgba(230, 36, 41, 0.4);
+}
+
+h2 {
+    color: #e62429;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #eeeeee;
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   DESCRIÇÕES
+===================================== */
+
+p {
+    color: #dddddd;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   BOTÕES GERAIS
+===================================== */
+
+button {
+    background-color: #e62429;
+    color: white;
+
+    border: none;
+    padding: 15px 25px;
+
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background-color: #b91c22;
+    transform: scale(1.05);
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+/* =====================================
+   TELA INICIAL
+===================================== */
+
+#start-screen {
+    background: rgba(10, 10, 10, 0.88);
+
+    border: 2px solid #e62429;
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 25px rgba(230, 36, 41, 0.5),
+        0 0 50px rgba(0, 0, 0, 0.8);
+}
+
+#start-screen h1 {
+    color: #e62429;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+#start-screen p {
+    color: #eeeeee;
+}
+
+/* =====================================
+   INFORMAÇÕES DA PARTIDA
+===================================== */
+
+#quiz-info {
+    margin: 20px 0 30px;
+}
+
+#quiz-info p {
+    color: #dddddd;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   CRONÔMETRO
+===================================== */
+
+#timer {
+    display: inline-block;
+
+    background-color: #292929;
+    color: white;
+
+    padding: 10px 20px;
+    border-radius: 10px;
+
+    border: 1px solid #e62429;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#timer.tempo-alerta {
+    background-color: #e62429;
+    color: white;
+    animation: alerta 1s infinite alternate;
+}
+
+@keyframes alerta {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0.65;
+    }
+}
+
+/* =====================================
+   ÁREA DAS PERGUNTAS
+===================================== */
+
+#question-area {
+    margin-top: 20px;
+}
+
+#question-counter,
+#score {
+    color: #eeeeee;
+    font-weight: bold;
+}
+
+#question-text {
+    color: white;
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   ALTERNATIVAS
+===================================== */
+
+#answer-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.answer-btn {
+    width: 100%;
+    padding: 14px 16px;
+
+    background-color: #252525;
+    color: white;
+
+    border: 2px solid #444444;
+    border-radius: 10px;
+
+    font-size: 16px;
+    text-align: left;
+
+    transition: 0.3s;
+}
+
+.answer-btn:hover:not(:disabled) {
+    background-color: #3a2020;
+    border-color: #e62429;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   RESPOSTA CORRETA
+===================================== */
+
+.answer-btn.correct-answer {
+    background-color: #155724;
+    color: white;
+    border: 2px solid #28a745;
+}
+
+/* =====================================
+   RESPOSTA ERRADA
+===================================== */
+
+.answer-btn.wrong-answer {
+    background-color: #721c24;
+    color: white;
+    border: 2px solid #dc3545;
+}
+
+/* =====================================
+   ALTERNATIVAS BLOQUEADAS
+===================================== */
+
+.answer-btn:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+/* =====================================
+   FEEDBACK DAS RESPOSTAS
+===================================== */
+
+#feedback {
+    margin-top: 25px;
+    padding: 15px;
+
+    border-radius: 10px;
+
+    background-color: #252525;
+    color: #eeeeee;
+
+    border-left: 4px solid #e62429;
+
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* =====================================
+   PRÓXIMA PERGUNTA
+===================================== */
+
+#next-btn {
+    margin-top: 15px;
+    width: 100%;
+
+    background-color: #e62429;
+    color: white;
+
+    font-weight: bold;
+}
+
+/* =====================================
+   RESULTADO FINAL
+===================================== */
+
+#result-screen {
+    background: rgba(10, 10, 10, 0.92);
+    color: white;
+
+    border: 2px solid #e62429;
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 25px rgba(230, 36, 41, 0.45);
+}
+
+#result-screen h1,
+#result-screen h2 {
+    color: #e62429;
+}
+
+#final-score {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#final-correct {
+    color: #28a745;
+    font-weight: bold;
+}
+
+#final-wrong {
+    color: #ff5555;
+    font-weight: bold;
+}
+
+#result-message {
+    color: #eeeeee;
+}
+
+/* =====================================
+   ADAPTAÇÃO PARA CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+        background-attachment: scroll;
+    }
+
+    .container {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    #start-screen h1 {
+        font-size: 30px;
+    }
+
+    #question-text {
+        font-size: 19px;
+    }
+
+    .answer-btn {
+        font-size: 15px;
+        padding: 13px;
+    }
+
+    #final-score {
+        font-size: 25px;
+    }
+}
+
+/* IDENTIDADE MARVEL STUDIOS */
+#start-screen h1::before {
+    content: "MARVEL STUDIOS";
+    display: block;
+    width: fit-content;
+    margin: 0 auto 15px auto;
+    padding: 7px 13px;
+
+    background-color: #e62429;
+    color: #ffffff;
+
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 12px rgba(230, 36, 41, 0.7);
+}

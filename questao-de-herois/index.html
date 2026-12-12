@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Questão de Heróis</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <!-- PRIMEIRA TELA: Página inicial -->
+        <section id="start-screen">
+
+            <h1>Questão de Heróis</h1>
+
+            <p>
+                O multiverso está cheio de desafios!
+                Teste seus conhecimentos e descubra se você
+                está preparado para essa missão.
+            </p>
+
+            <button id="start-btn">
+                Começar aventura
+            </button>
+
+        </section>
+
+
+        <!-- SEGUNDA TELA: Introdução -->
+        <section id="quiz-screen" hidden>
+
+            <h2>Prepare-se para o desafio!</h2>
+
+            <p>
+                Uma nova missão acaba de começar!
+                Heróis, vilões e grandes histórias fazem
+                parte desse desafio. Responda às perguntas
+                e mostre o quanto você conhece o universo Marvel!
+            </p>
+
+            <button id="start-quiz-btn">
+                Iniciar quiz
+            </button>
+
+        </section>
+
+
+        <!-- TERCEIRA TELA: Perguntas -->
+        <section id="questions-screen" hidden>
+
+            <h2>Desafio Marvel</h2>
+
+            <div id="quiz-info">
+
+                <p id="question-counter">
+                    Pergunta 1 de 10
+                </p>
+
+                <p id="score">
+                    Pontuação: 0
+                </p>
+
+                <p id="timer">
+                    Tempo: 30 segundos
+                </p>
+
+            </div>
+
+            <div id="question-area">
+
+                <h3 id="question-text">
+                    A pergunta aparecerá aqui.
+                </h3>
+
+                <div id="answer-buttons">
+
+                    <button class="answer-btn" data-answer="0"></button>
+
+                    <button class="answer-btn" data-answer="1"></button>
+
+                    <button class="answer-btn" data-answer="2"></button>
+
+                    <button class="answer-btn" data-answer="3"></button>
+
+                    <button class="answer-btn" data-answer="4"></button>
+
+                </div>
+
+            </div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+            <button id="next-btn" hidden>
+                Próxima pergunta
+            </button>
+
+        </section>
+
+
+        <!-- QUARTA TELA: RESULTADO FINAL -->
+        <section id="result-screen" hidden>
+
+            <h2>Missão concluída!</h2>
+
+            <p>Você chegou ao final do desafio Marvel!</p>
+
+            <div id="final-score">
+                0 / 100 pontos
+            </div>
+
+            <p id="final-correct">
+                Acertos: 0
+            </p>
+
+            <p id="final-wrong">
+                Erros: 0
+            </p>
+
+            <h3 id="result-message">
+                Seu resultado aparecerá aqui.
+            </h3>
+
+            <button id="restart-btn">
+                Jogar novamente
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
